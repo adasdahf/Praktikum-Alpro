@@ -1,0 +1,3 @@
+[submodule ".github/traya"]
+	path = .github/traya
+	url = https://github.com/adasdahf/traya.git
